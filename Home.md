@@ -9,7 +9,7 @@
 Lista:
 * elemento _italica_
 * elemento **negrita**
-* elemento
+* elemento [InstructivoInstalación](InstructivoInstalacion)
 
 Código: `print "hola mundo"`
 
