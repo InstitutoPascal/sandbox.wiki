@@ -19,3 +19,5 @@ Fragmento de código (resaltando sintaxis):
 import os
 print os.listdir("/")
 ```
+
+Ver http://code.google.com/p/pascal-sistemas/w/list (adaptar!)
